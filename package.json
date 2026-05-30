@@ -1,0 +1,31 @@
+{
+  "name": "@huekit/scale",
+  "version": "1.0.0",
+  "description": "Generate a perceptual lightness scale from one OKLCH color. Part of huekit, the OKLCH toolkit for designers.",
+  "keywords": [
+    "oklch", "oklab", "color", "css", "color-scale", "lightness-scale",
+    "palette", "design-system", "tailwind", "color-palette", "huekit"
+  ],
+  "author": { "name": "Vinod Rajpurohit", "url": "https://github.com/doniv01" },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/doniv01/huekit-scale.git"
+  },
+  "homepage": "https://github.com/doniv01/huekit-scale#readme",
+  "bugs": { "url": "https://github.com/doniv01/huekit-scale/issues" },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "files": ["dist", "README.md", "LICENSE"],
+  "publishConfig": { "access": "public" },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "devDependencies": { "typescript": "^5.4.0", "vitest": "^1.6.0" },
+  "engines": { "node": ">=18" },
+  "sideEffects": false
+}
